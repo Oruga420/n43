@@ -1,0 +1,321 @@
+:root {
+  --blue-900: #0b2b66;
+  --blue-800: #123a86;
+  --blue-700: #1d52b7;
+  --blue-600: #2a6dd8;
+  --blue-500: #3c8cff;
+  --blue-300: #bcd7ff;
+  --blue-200: #d3e6ff;
+  --blue-100: #edf6ff;
+  --blue-50: #f7fbff;
+  --ink: #0c2a5a;
+  --paper: #ffffff;
+  --shadow: rgba(12, 42, 90, 0.15);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body), sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  min-height: 100vh;
+}
+
+a {
+  color: var(--blue-700);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--blue-900);
+}
+
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding: 48px 20px 80px;
+  background: radial-gradient(circle at top right, var(--blue-100), transparent 60%);
+  overflow: hidden;
+}
+
+.webgl {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.4;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.sheet {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+  background: var(--paper);
+  border-radius: 28px;
+  border: 2px solid var(--blue-200);
+  box-shadow: 10px 12px 0 var(--shadow);
+  padding: 40px 44px 48px;
+  backdrop-filter: blur(6px);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: 24px;
+  align-items: start;
+}
+
+.role {
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+  color: var(--blue-700);
+  font-weight: 700;
+}
+
+.name {
+  font-family: var(--font-heading), sans-serif;
+  font-size: clamp(2.3rem, 3vw, 3rem);
+  margin: 0 0 12px;
+  color: var(--blue-900);
+}
+
+.summary {
+  margin: 0;
+  line-height: 1.7;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.contact-card {
+  background: var(--blue-50);
+  border-radius: 20px;
+  border: 2px solid var(--blue-200);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 4px 6px 0 var(--shadow);
+}
+
+.contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.download-button {
+  border: 2px solid var(--blue-700);
+  background: var(--blue-500);
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 3px 4px 0 var(--shadow);
+  transition: transform 150ms ease, box-shadow 150ms ease;
+}
+
+.download-button:hover,
+.download-button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 5px 6px 0 var(--shadow);
+}
+
+.section {
+  margin-top: 32px;
+}
+
+.section-title {
+  font-family: var(--font-heading), sans-serif;
+  font-size: 1.35rem;
+  margin: 0 0 16px;
+  color: var(--blue-900);
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 6px;
+  background: var(--blue-200);
+  border-radius: 999px;
+}
+
+.skills {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.skill-group {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+}
+
+.skill-title {
+  font-weight: 700;
+  color: var(--blue-800);
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 2px solid var(--blue-200);
+  background: #fff;
+  box-shadow: 3px 3px 0 var(--shadow);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.role-card {
+  border: 2px solid var(--blue-200);
+  border-radius: 18px;
+  padding: 16px 18px;
+  background: var(--blue-50);
+  box-shadow: 4px 5px 0 var(--shadow);
+}
+
+.role-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.role-title {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--blue-900);
+}
+
+.role-company {
+  margin: 4px 0 0;
+  font-weight: 700;
+  color: var(--blue-700);
+}
+
+.role-dates {
+  font-weight: 700;
+  color: var(--blue-800);
+}
+
+.role-bullets {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.6;
+}
+
+.role-bullets li + li {
+  margin-top: 6px;
+}
+
+.education {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.education-card {
+  border: 2px dashed var(--blue-300);
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 4px 5px 0 var(--shadow);
+}
+
+.education-title {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  color: var(--blue-900);
+}
+
+.education-school {
+  margin: 0 0 6px;
+  font-weight: 700;
+  color: var(--blue-700);
+}
+
+.education-dates {
+  font-weight: 600;
+  color: var(--blue-800);
+}
+
+@media (max-width: 900px) {
+  .sheet {
+    padding: 32px 24px 36px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-card {
+    width: 100%;
+  }
+
+  .skill-group {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .page {
+    padding: 0;
+    background: #fff;
+  }
+
+  .webgl,
+  .download-button {
+    display: none;
+  }
+
+  .sheet {
+    box-shadow: none;
+    border: none;
+    padding: 24px;
+  }
+
+  .role-card,
+  .education-card,
+  .contact-card,
+  .tag {
+    box-shadow: none;
+  }
+}
